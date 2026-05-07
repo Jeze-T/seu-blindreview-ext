@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEU 盲审结果查询</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 300px;
+      font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background: #fafbff;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 4px;
+    }
+    .subtitle {
+      font-size: 11px;
+      color: #aaa;
+      margin-bottom: 18px;
+    }
+    #query-btn {
+      width: 100%;
+      padding: 11px;
+      background: #4f6ef7;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background .2s;
+    }
+    #query-btn:hover { background: #3a58e0; }
+    #query-btn:disabled { background: #b3bffa; cursor: not-allowed; }
+    #status {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #555;
+      text-align: center;
+      min-height: 20px;
+    }
+    .cached-result {
+      margin-top: 14px;
+      background: #f0f3ff;
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .cached-result .label {
+      font-size: 11px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+    .cached-result .score-row {
+      display: flex;
+      justify-content: space-around;
+    }
+    .cached-result .score-item {
+      text-align: center;
+    }
+    .cached-result .score-num {
+      font-size: 28px;
+      font-weight: 800;
+      color: #4f6ef7;
+    }
+    .cached-result .score-sub {
+      font-size: 11px;
+      color: #aaa;
+    }
+    .cached-result .fetched-at {
+      font-size: 10px;
+      color: #ccc;
+      text-align: right;
+      margin-top: 8px;
+    }
+    .tip {
+      font-size: 11px;
+      color: #bbb;
+      text-align: center;
+      margin-top: 16px;
+      line-height: 1.5;
+    }
+    .not-seu {
+      font-size: 13px;
+      color: #e74c3c;
+      text-align: center;
+      padding: 10px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>📋 论文盲审结果查询</h1>
+  <p class="subtitle">东南大学研究生教务系统</p>
+
+  <div id="main-area">
+    <button id="query-btn">立即查询 PSCJ 评分</button>
+    <div id="status"></div>
+    <div id="cached-area"></div>
+    <p class="tip">点击后将在当前页面弹窗显示结果<br>数据仅存于本地，不上传任何服务器</p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

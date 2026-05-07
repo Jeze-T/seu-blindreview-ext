@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "SEU 盲审结果查询",
+  "version": "1.0.0",
+  "description": "登录东南大学教务系统后，自动查询论文盲审专家评分（PSCJ）并弹窗显示",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://ehall.seu.edu.cn/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://ehall.seu.edu.cn/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_title": "查询盲审结果"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

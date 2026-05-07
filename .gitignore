@@ -1,0 +1,10 @@
+# 浏览器插件通用忽略
+*.log
+.DS_Store
+node_modules/
+.vscode/
+.idea/
+*.zip
+*.crx
+*.pem
+tmp/

@@ -11,7 +11,7 @@
 
 ## 使用方法
 
-1. 登录 [东南大学教务系统](https://ehall.seu.edu.cn)
+1. 登录 [东南大学教务系统](https://ehall.seu.edu.cn/gsapp/sys/wddbsqappseu/*default/index.do?t_s=1778206906664&EMAP_LANG=zh&THEME=indigo&amp_sec_version_=1&gid_=S3RHNWRlcnY2U3pNMzVNUzRaMnY3V3lIUEZRcUtEc3BubDJNUWhzRkphVHgrNHJ6MHhHaHJOcUdtVXYyNnhJdHBmakJJUzM2aThkbnhSWElQVkNUcnc9PQ#/xsbdjcsq)
 2. 点击浏览器右上角扩展图标
 3. 点击 **立即查询 PSCJ 评分**
 4. 结果将在当前页面以弹窗形式显示
